@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+.venv/
+
+# Dataset
+data/raw/
+
+# Outputs (optional, keep figures only if mau)
+outputs/checkpoints/
+
+# Mac
+.DS_Store

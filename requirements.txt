@@ -1,0 +1,10 @@
+torch
+torchvision
+torchaudio
+monai
+SimpleITK
+nibabel
+matplotlib
+numpy
+scikit-learn
+tqdm
