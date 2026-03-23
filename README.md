@@ -75,7 +75,6 @@ Note: Background class excluded from mean Dice.
 
 ![Sample 1](outputs/figures/sample_1.png)  
 ![Sample 2](outputs/figures/sample_2.png)  
-![Sample 3](outputs/figures/sample_3.png)
 
 ---
 
